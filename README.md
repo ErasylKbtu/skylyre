@@ -77,13 +77,6 @@ npm run build    # production build in dist/
 
 This project was generated with AI (Claude Code). The teacher allowed full use of AI.
 
-### My original request
-
-> Generate completely new React application with AI.
-> Requirements: Project idea has to be original, fun and as non-basic as possible. The application must be fully functional, interactive, visually appealing, responsive and deployed.
-> Submission: 1. Deployed application link 2. Github link with your project code and a Readme file with your project idea description and your exact prompt.
->
-> нужно сделать задание на реакте преподаватель дает полное право использовать ии так что можешь себя не ограничевать в силах создай новый файл внутри ректпрожект и там сделай это задание и подготовь полный промт
 
 ### Full prompt (the detailed version the app was built from)
 
