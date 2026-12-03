@@ -426,7 +426,7 @@ kbd {
 .g-star.a { fill: #4f8ec4; } .g-star.b { fill: #d98a35; } .g-star.c { fill: #8b67c9; }
 .keys { list-style: none; padding: 0; margin: 16px 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13.5px; }
 .guide-foot { font-family: var(--display); font-size: 16px; margin: 0 0 18px; max-width: 64ch; }
-.play.start { background: var(--ink); color: var(--parchment); }
+.play.start { background: var(--ink); color: var(--parchment); width: auto; padding: 12px 26px; }
 
 /* ---- toast -------------------------------------------------------------- */
 .toast-slot { position: fixed; left: 50%; bottom: 96px; translate: -50% 0; z-index: 20; pointer-events: none; width: max-content; max-width: calc(100vw - 24px); }
